@@ -20,3 +20,9 @@ Ref:![](https://images2018.cnblogs.com/blog/834468/201803/834468-201803220022547
 https://www.cnblogs.com/nullzx/p/7968110.html<br>
 https://www.youtube.com/watch?v=zxa4ZXnbMVw
 
+https://www.youtube.com/watch?v=TyWtx7q2D7Y :right?
+
+https://algs4.cs.princeton.edu/home/
+
+
+
